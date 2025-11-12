@@ -6,7 +6,7 @@ public class LazySingleton {
 
     private LazySingleton() {}
 
-    public static synchronized LazySingleton getInstance() {
+    public static LazySingleton getInstance() {
         if (instance == null) {
             instance = new LazySingleton();
         }

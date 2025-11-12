@@ -2,16 +2,9 @@ package Singleton;
 
 public class EagerSingleton {
 
-    private static EagerSingleton instance;
+    private static final EagerSingleton instance = new EagerSingleton();
 
-    private EagerSingleton() {}
-
-    static {
-        try {
-            instance = new EagerSingleton();
-        } catch (Exception e) {
-            throw new RuntimeException("싱글톤 객체 생성 오류");
-        }
+    private EagerSingleton() {
     }
 
     public static EagerSingleton getInstance() {
